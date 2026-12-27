@@ -1,5 +1,5 @@
 // Simpan salinan aplikasi supaya tetap bisa dibuka tanpa sinyal. Selalu coba versi terbaru dulu.
-const C='kas-v1';
+const C='mfin-v1';
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['./','index.html','manifest.json','icon-180.png','icon-192.png','icon-512.png'])))});
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;

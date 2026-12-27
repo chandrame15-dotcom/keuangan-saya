@@ -1,11 +1,11 @@
 {
- "name": "Keuangan Saya",
- "short_name": "Keuangan",
+ "name": "M-fin",
+ "short_name": "M-fin",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#1d2bd8",
- "theme_color": "#1d2bd8",
+ "background_color": "#12208c",
+ "theme_color": "#12208c",
  "icons": [
   {
    "src": "icon-192.png",
