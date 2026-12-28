@@ -388,7 +388,7 @@ label{display:block;font-size:14px;color:var(--mute);margin:10px 0 4px}
 
   /* ---- Akun Google (OAuth, hanya baca Gmail) ---- */
   const SCOPE='https://www.googleapis.com/auth/gmail.readonly';
-  const DEFAULT_CLIENT_ID='__CLIENT_ID__';
+  const DEFAULT_CLIENT_ID='326813533457-m1pkuq935ftjgg26vndj651bfqjnr37u.apps.googleusercontent.com';
   const redirect=location.origin+location.pathname;
   const G={
     clientId(){return (localStorage.getItem('mf_cid')||'').trim()||(DEFAULT_CLIENT_ID.indexOf('__')===0?'':DEFAULT_CLIENT_ID)},
