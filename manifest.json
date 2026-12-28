@@ -1,10 +1,10 @@
 {
- "name": "M-fin",
- "short_name": "M-fin",
+ "name": "M-Fin",
+ "short_name": "M-Fin",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#12208c",
+ "background_color": "#ffffff",
  "theme_color": "#12208c",
  "icons": [
   {
@@ -16,7 +16,7 @@
    "src": "icon-512.png",
    "sizes": "512x512",
    "type": "image/png",
-   "purpose": "any maskable"
+   "purpose": "any"
   }
  ]
 }

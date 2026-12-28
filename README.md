@@ -1,4 +1,4 @@
-# M-fin — buku kas pribadi (web app)
+# M-Fin — buku kas pribadi (web app)
 
 Aplikasi web yang dipasang di layar depan iPhone (Safari → Bagikan → Tambahkan ke Layar Utama).
 
